@@ -17,13 +17,9 @@ I'm **Kaka** (`@radikasandi`). This is my space to share projects, experiments, 
 - Setting up this profile and building in public, one step at a time.
 - More about my current projects and interests will appear here as I share them.
 
-## 📊 GitHub at a Glance
+## 🔎 Explore
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=radikasandi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Kaka's GitHub stats" />
-
-</div>
+Take a look at my [public repositories](https://github.com/radikasandi?tab=repositories). I'll add project highlights here as I share them.
 
 ## 🤝 Say Hello
 
